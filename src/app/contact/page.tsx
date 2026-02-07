@@ -95,8 +95,8 @@ export default function ContactPage() {
         <div className="w-full md:w-1/2 flex justify-center items-center">
           <div className="relative w-72 h-72 md:w-full md:h-96">
             <Image
-              src="/transparent.png"
-              alt="Contact Illustration"
+              src="/contact.jfif"
+              alt="Contact"
               width={800}
               height={484}
               className="object-contain drop-shadow-[0_0_25px_rgba(0,255,255,0.35)]"
